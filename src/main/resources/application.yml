@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: credit-service
+  config:
+   import: configserver:http://configserver:8989
+  # data:
+  #   mongodb:
+  #     host: localhost
+  #     port: 27017
+  #     database: credit
+
+
+server:
+  port: 8084
+  error:
+    include-message: always
